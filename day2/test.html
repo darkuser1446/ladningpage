@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Marketing Workshop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --navy: #0f172a;
+        --navy-light: #1e293b;
+        --cyan: #06b6d4;
+        --violet: #7c3aed;
+        --coral: #f97316;
+        --coral-glow: rgba(249, 115, 22, 0.4);
+        --text-light: #f8fafc;
+        --text-muted: #cbd5e1;
+        --glass: rgba(255, 255, 255, 0.05);
+        --glass-border: rgba(255, 255, 255, 0.1);
+        --shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, sans-serif;
+        background-color: var(--navy);
+        color: var(--text-light);
+        line-height: 1.6;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: none;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, var(--coral), #e25822);
+        color: white;
+        box-shadow: 0 4px 15px var(--coral-glow);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px var(--coral-glow);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: var(--text-light);
+        border: 2px solid var(--navy-light);
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--cyan);
+        color: var(--cyan);
+      }
+
+      /* Header */
+      header {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+        padding: 20px 0;
+        transition: all 0.3s ease;
+        background: rgba(15, 23, 42, 0.9);
+        backdrop-filter: blur(10px);
+      }
+
+      header.scrolled {
+        padding: 15px 0;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 1.8rem;
+        background: linear-gradient(to right, var(--cyan), var(--violet));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 30px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: var(--text-muted);
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      nav ul li a:hover {
+        color: var(--cyan);
+      }
+
+      .mobile-menu {
+        display: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      .mobile-register {
+        display: none;
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 768px) {
+        .mobile-menu {
+          display: block;
+          order: 2;
+        }
+
+        .mobile-register {
+          display: flex;
+          order: 1;
+          margin-left: auto;
+          margin-right: 20px;
+        }
+
+        nav ul {
+          display: none;
+          position: absolute;
+          top: 70px;
+          left: 0;
+          width: 100%;
+          background: var(--navy-light);
+          flex-direction: column;
+          padding: 20px;
+          box-shadow: var(--shadow);
+          border-top: 1px solid var(--navy-light);
+        }
+
+        nav ul.show {
+          display: flex;
+        }
+
+        nav ul li {
+          margin: 10px 0;
+        }
+
+        .desktop-register {
+          display: none;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .logo {
+          font-size: 1.5rem;
+        }
+
+        .btn {
+          padding: 10px 18px;
+          font-size: 0.85rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">DigitalGrowth</div>
+
+        <!-- Mobile Register Button (visible only on mobile) -->
+        <a href="#registration" class="btn btn-primary mobile-register"
+          >Register Now</a
+        >
+
+        <!-- Mobile Menu Toggle -->
+        <div class="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- Navigation -->
+        <nav>
+          <ul>
+            <li><a href="#learn">What You'll Learn</a></li>
+            <li><a href="#agenda">Agenda</a></li>
+            <li><a href="#instructor">Instructor</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li class="desktop-register">
+              <a href="#registration" class="btn btn-primary">Register Now</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Rest of the page content would go here -->
+    <div style="height: 2000px; padding-top: 100px; text-align: center">
+      <h1>Scroll down to see the fixed header in action</h1>
+      <p>Resize the browser to see the mobile layout</p>
+    </div>
+
+    <script>
+      // Mobile menu toggle
+      document
+        .querySelector(".mobile-menu")
+        .addEventListener("click", function () {
+          document.querySelector("nav ul").classList.toggle("show");
+        });
+
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        if (window.scrollY > 100) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll("nav ul li a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelector("nav ul").classList.remove("show");
+        });
+      });
+    </script>
+  </body>
+</html>

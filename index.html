@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerPath Pro | Expert Career Guidance & Counseling</title>
+    <meta
+      name="description"
+      content="Find your ideal career path with expert guidance, proven assessments, and personalized roadmaps. Book a free consultation today."
+    />
+
+    <!-- Social Media Meta Tags -->
+    <meta
+      property="og:title"
+      content="CareerPath Pro | Expert Career Guidance"
+    />
+    <meta
+      property="og:description"
+      content="Find your ideal career path with expert guidance, proven assessments, and personalized roadmaps."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>"
+    />
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* CSS Variables */
+      :root {
+          --primary: #1e3a8a;
+          --primary-dark: #172554;
+          --accent: #f97316;
+          --accent-dark: #ea580c;
+          --light-bg: #f8fafc;
+          --dark-text: #1e293b;
+          --light-text: #64748b;
+          --border-color: #e2e8f0;
+          --white: #ffffff;
+          --success: #10b981;
+          --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+          --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+          --transition: all 0.3s ease;
+          --border-radius: 8px;
+      }
+
+      /* Reset and Base Styles */
+      * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+
+      html {
+          scroll-behavior: smooth;
+      }
+
+      body {
+          font-family: 'Inter', sans-serif;
+          line-height: 1.6;
+          color: var(--dark-text);
+          background-color: var(--white);
+      }
+
+      .container {
+          width: 100%;
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 0 20px;
+      }
+
+      section {
+          padding: 80px 0;
+      }
+
+      h1, h2, h3, h4 {
+          margin-bottom: 1rem;
+          line-height: 1.2;
+          font-weight: 600;
+      }
+
+      h1 {
+          font-size: 2.5rem;
+      }
+
+      h2 {
+          font-size: 2rem;
+          text-align: center;
+          margin-bottom: 3rem;
+      }
+
+      p {
+          margin-bottom: 1.5rem;
+          color: var(--light-text);
+      }
+
+      .btn {
+          display: inline-block;
+          padding: 12px 24px;
+          border-radius: var(--border-radius);
+          text-decoration: none;
+          font-weight: 600;
+          cursor: pointer;
+          transition: var(--transition);
+          border: none;
+          font-size: 1rem;
+          text-align: center;
+      }
+
+      .btn-primary {
+          background-color: var(--accent);
+          color: white;
+      }
+
+      .btn-primary:hover {
+          background-color: var(--accent-dark);
+          transform: translateY(-2px);
+          box-shadow: var(--shadow-lg);
+      }
+
+      .btn-secondary {
+          background-color: var(--primary);
+          color: white;
+      }
+
+      .btn-secondary:hover {
+          background-color: var(--primary-dark);
+          transform: translateY(-2px);
+          box-shadow: var(--shadow-lg);
+      }
+
+      .btn-outline {
+          background-color: transparent;
+          color: var(--primary);
+          border: 1px solid var(--primary);
+      }
+
+      .btn-outline:hover {
+          background-color: var(--primary);
+          color: white;
+      }
+
+      .text-center {
+          text-align: center;
+      }
+
+      .section-subtitle {
+          text-align: center;
+          max-width: 700px;
+          margin: 0 auto 3rem;
+          color: var(--light-text);
+      }
+
+      /* Header & Navigation */
+      header {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          background-color: var(--white);
+          box-shadow: var(--shadow);
+          z-index: 1000;
+          transition: var(--transition);
+      }
+
+      nav {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 20px 0;
+      }
+
+      .logo {
+          font-size: 1.5rem;
+          font-weight: 700;
+          color: var(--primary);
+          text-decoration: none;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+      }
+
+      .nav-links {
+          display: flex;
+          list-style: none;
+          gap: 2rem;
+      }
+
+      .nav-links a {
+          text-decoration: none;
+          color: var(--dark-text);
+          font-weight: 500;
+          transition: var(--transition);
+      }
+
+      .nav-links a:hover {
+          color: var(--primary);
+      }
+
+      .nav-cta {
+          margin-left: 1rem;
+      }
+
+      .hamburger {
+          display: none;
+          cursor: pointer;
+          font-size: 1.5rem;
+      }
+
+      /* Hero Section */
+      #hero {
+          padding-top: 120px;
+          background: linear-gradient(135deg, var(--light-bg) 0%, var(--white) 100%);
+      }
+
+      .hero-content {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 4rem;
+          align-items: center;
+      }
+
+      .hero-text h1 {
+          font-size: 3rem;
+          margin-bottom: 1.5rem;
+      }
+
+      .hero-text p {
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+      }
+
+      .hero-btns {
+          display: flex;
+          gap: 1rem;
+          margin-bottom: 2rem;
+      }
+
+      .trust-badges {
+          display: flex;
+          align-items: center;
+          gap: 1rem;
+          margin-top: 2rem;
+      }
+
+      .trust-badges img {
+          height: 40px;
+      }
+
+      .hero-form {
+          background-color: var(--white);
+          padding: 2rem;
+          border-radius: var(--border-radius);
+          box-shadow: var(--shadow-lg);
+      }
+
+      .form-group {
+          margin-bottom: 1.5rem;
+      }
+
+      .form-group label {
+          display: block;
+          margin-bottom: 0.5rem;
+          font-weight: 500;
+      }
+
+      .form-control {
+          width: 100%;
+          padding: 12px;
+          border: 1px solid var(--border-color);
+          border-radius: var(--border-radius);
+          font-size: 1rem;
+          transition: var(--transition);
+      }
+
+      .form-control:focus {
+          outline: none;
+          border-color: var(--primary);
+          box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+      }
+
+      .form-row {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 1rem;
+      }
+
+      .consent-text {
+          font-size: 0.85rem;
+          color: var(--light-text);
+          margin-top: 1rem;
+      }
+
+      .urgency-text {
+          background-color: #fef3c7;
+          padding: 10px;
+          border-radius: var(--border-radius);
+          text-align: center;
+          margin-top: 1rem;
+          font-size: 0.9rem;
+          color: #92400e;
+      }
+
+      /* Why Us Section */
+      .value-cards {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 2rem;
+      }
+
+      .value-card {
+          background-color: var(--white);
+          padding: 2rem;
+          border-radius: var(--border-radius);
+          box-shadow: var(--shadow);
+          transition: var(--transition);
+          text-align: center;
+      }
+
+      .value-card:hover {
+          transform: translateY(-5px);
+          box-shadow: var(--shadow-lg);
+      }
+
+      .value-icon {
+          width: 60px;
+          height: 60px;
+          background-color: rgba(30, 58, 138, 0.1);
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: 0 auto 1.5rem;
+          color: var(--primary);
+          font-size: 1.5rem;
+      }
+
+      /* How It Works Section */
+      .process-steps {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 2rem;
+          margin-bottom: 3rem;
+      }
+
+      .process-step {
+          text-align: center;
+          padding: 2rem;
+      }
+
+      .step-number {
+          width: 50px;
+          height: 50px;
+          background-color: var(--primary);
+          color: white;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: 0 auto 1.5rem;
+          font-weight: 700;
+          font-size: 1.2rem;
+      }
+
+      /* Services Section */
+      .services-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 2rem;
+      }
+
+      .service-card {
+          background-color: var(--white);
+          border-radius: var(--border-radius);
+          overflow: hidden;
+          box-shadow: var(--shadow);
+          transition: var(--transition);
+          position: relative;
+      }
+
+      .service-card:hover {
+          transform: translateY(-5px);
+          box-shadow: var(--shadow-lg);
+      }
+
+      .service-card.popular::before {
+          content: "Most Popular";
+          position: absolute;
+          top: 15px;
+          right: -30px;
+          background-color: var(--accent);
+          color: white;
+          padding: 5px 30px;
+          font-size: 0.8rem;
+          font-weight: 600;
+          transform: rotate(45deg);
+      }
+
+      .service-header {
+          background-color: var(--primary);
+          color: white;
+          padding: 1.5rem;
+          text-align: center;
+      }
+
+      .service-body {
+          padding: 1.5rem;
+      }
+
+      .service-features {
+          list-style: none;
+          margin: 1.5rem 0;
+      }
+
+      .service-features li {
+          padding: 0.5rem 0;
+          border-bottom: 1px solid var(--border-color);
+          display: flex;
+          align-items: center;
+          gap: 10px;
+      }
+
+      .service-features li:last-child {
+          border-bottom: none;
+      }
+
+      .service-features li i {
+          color: var(--success);
+      }
+
+      .service-price {
+          font-size: 1.5rem;
+          font-weight: 700;
+          text-align: center;
+          margin: 1.5rem 0;
+          color: var(--primary);
+      }
+
+      /* Testimonials Section */
+      .testimonials {
+          background-color: var(--light-bg);
+      }
+
+      .testimonial-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 2rem;
+      }
+
+      .testimonial-card {
+          background-color: var(--white);
+          padding: 2rem;
+          border-radius: var(--border-radius);
+          box-shadow: var(--shadow);
+      }
+
+      .testimonial-text {
+          font-style: italic;
+          margin-bottom: 1.5rem;
+          position: relative;
+      }
+
+      .testimonial-text::before {
+          content: """;
+          font-size: 4rem;
+          color: var(--border-color);
+          position: absolute;
+          top: -20px;
+          left: -10px;
+          font-family: Georgia, serif;
+      }
+
+      .testimonial-author {
+          display: flex;
+          align-items: center;
+          gap: 1rem;
+      }
+
+      .author-avatar {
+          width: 50px;
+          height: 50px;
+          border-radius: 50%;
+          background-color: var(--border-color);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          color: var(--light-text);
+      }
+
+      .author-info h4 {
+          margin-bottom: 0.25rem;
+      }
+
+      .author-info p {
+          margin-bottom: 0;
+          font-size: 0.9rem;
+      }
+
+      /* Case Study Section */
+      .case-study {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 4rem;
+          align-items: center;
+          background-color: var(--white);
+          padding: 3rem;
+          border-radius: var(--border-radius);
+          box-shadow: var(--shadow);
+      }
+
+      .case-study-stats {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 1rem;
+          margin: 2rem 0;
+      }
+
+      .stat {
+          text-align: center;
+          padding: 1rem;
+      }
+
+      .stat-number {
+          font-size: 2rem;
+          font-weight: 700;
+          color: var(--primary);
+          display: block;
+      }
+
+      .stat-label {
+          font-size: 0.9rem;
+          color: var(--light-text);
+      }
+
+      /* FAQ Section */
+      .faq-container {
+          max-width: 800px;
+          margin: 0 auto;
+      }
+
+      .faq-item {
+          margin-bottom: 1rem;
+          border: 1px solid var(--border-color);
+          border-radius: var(--border-radius);
+          overflow: hidden;
+      }
+
+      .faq-question {
+          padding: 1.5rem;
+          background-color: var(--white);
+          cursor: pointer;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          font-weight: 500;
+      }
+
+      .faq-answer {
+          padding: 0 1.5rem;
+          max-height: 0;
+          overflow: hidden;
+          transition: max-height 0.3s ease;
+      }
+
+      .faq-answer.active {
+          padding: 0 1.5rem 1.5rem;
+          max-height: 500px;
+      }
+
+      /* Footer */
+      footer {
+          background-color: var(--primary-dark);
+          color: white;
+          padding: 3rem 0 1rem;
+      }
+
+      .footer-content {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 2rem;
+          margin-bottom: 2rem;
+      }
+
+      .footer-column h3 {
+          color: white;
+          margin-bottom: 1.5rem;
+          font-size: 1.2rem;
+      }
+
+      .footer-links {
+          list-style: none;
+      }
+
+      .footer-links li {
+          margin-bottom: 0.75rem;
+      }
+
+      .footer-links a {
+          color: #cbd5e1;
+          text-decoration: none;
+          transition: var(--transition);
+      }
+
+      .footer-links a:hover {
+          color: white;
+      }
+
+      .trust-logos {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 1rem;
+          margin-top: 1rem;
+      }
+
+      .trust-logo {
+          height: 40px;
+          background-color: rgba(255, 255, 255, 0.1);
+          border-radius: 4px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 0 10px;
+          color: white;
+          font-weight: 500;
+          font-size: 0.8rem;
+      }
+
+      .social-links {
+          display: flex;
+          gap: 1rem;
+          margin-top: 1rem;
+      }
+
+      .social-links a {
+          color: white;
+          font-size: 1.2rem;
+          transition: var(--transition);
+      }
+
+      .social-links a:hover {
+          color: var(--accent);
+      }
+
+      .copyright {
+          text-align: center;
+          padding-top: 2rem;
+          border-top: 1px solid rgba(255, 255, 255, 0.1);
+          color: #cbd5e1;
+          font-size: 0.9rem;
+      }
+
+      /* Modal */
+      .modal {
+          display: none;
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-color: rgba(0, 0, 0, 0.5);
+          z-index: 2000;
+          justify-content: center;
+          align-items: center;
+      }
+
+      .modal-content {
+          background-color: var(--white);
+          border-radius: var(--border-radius);
+          width: 90%;
+          max-width: 500px;
+          padding: 2rem;
+          position: relative;
+          box-shadow: var(--shadow-lg);
+      }
+
+      .modal-close {
+          position: absolute;
+          top: 15px;
+          right: 15px;
+          font-size: 1.5rem;
+          cursor: pointer;
+          color: var(--light-text);
+      }
+
+      .modal-header {
+          margin-bottom: 1.5rem;
+      }
+
+      /* Quiz Modal */
+      .quiz-container {
+          text-align: center;
+      }
+
+      .quiz-question {
+          margin-bottom: 1.5rem;
+      }
+
+      .quiz-options {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 1rem;
+          margin-bottom: 1.5rem;
+      }
+
+      .quiz-option {
+          padding: 1rem;
+          border: 1px solid var(--border-color);
+          border-radius: var(--border-radius);
+          cursor: pointer;
+          transition: var(--transition);
+      }
+
+      .quiz-option:hover {
+          background-color: var(--light-bg);
+      }
+
+      .quiz-option.selected {
+          background-color: rgba(30, 58, 138, 0.1);
+          border-color: var(--primary);
+      }
+
+      .quiz-nav {
+          display: flex;
+          justify-content: space-between;
+      }
+
+      /* Success Message */
+      .success-message {
+          display: none;
+          text-align: center;
+          padding: 2rem;
+      }
+
+      .success-icon {
+          width: 80px;
+          height: 80px;
+          background-color: var(--success);
+          color: white;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: 0 auto 1.5rem;
+          font-size: 2rem;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 992px) {
+          .hero-content {
+              grid-template-columns: 1fr;
+              gap: 2rem;
+          }
+
+          .hero-text {
+              text-align: center;
+          }
+
+          .hero-btns {
+              justify-content: center;
+          }
+
+          .case-study {
+              grid-template-columns: 1fr;
+          }
+      }
+
+      @media (max-width: 768px) {
+          h1 {
+              font-size: 2rem;
+          }
+
+          h2 {
+              font-size: 1.75rem;
+          }
+
+          .nav-links {
+              position: fixed;
+              top: 70px;
+              left: 0;
+              width: 100%;
+              background-color: var(--white);
+              flex-direction: column;
+              align-items: center;
+              padding: 2rem 0;
+              box-shadow: var(--shadow);
+              transform: translateY(-150%);
+              transition: var(--transition);
+              z-index: 999;
+          }
+
+          .nav-links.active {
+              transform: translateY(0);
+          }
+
+          .hamburger {
+              display: block;
+          }
+
+          .hero-btns {
+              flex-direction: column;
+              align-items: center;
+          }
+
+          .btn {
+              width: 100%;
+              max-width: 300px;
+          }
+
+          .form-row {
+              grid-template-columns: 1fr;
+          }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <div class="container">
+        <nav>
+          <a href="#" class="logo">
+            <i class="fas fa-briefcase"></i>
+            CareerPath Pro
+          </a>
+          <ul class="nav-links">
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Success Stories</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+          <div>
+            <a href="#" class="btn btn-outline nav-cta" id="quizTrigger"
+              >Take Career Quiz</a
+            >
+            <a href="#" class="btn btn-primary nav-cta" id="consultationTrigger"
+              >Book Consultation</a
+            >
+          </div>
+          <div class="hamburger">
+            <i class="fas fa-bars"></i>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>Find the career path that fits your strengths</h1>
+            <p>
+              Expert guidance, proven assessments, and actionable plans to help
+              you build a fulfilling career.
+            </p>
+            <div class="hero-btns">
+              <a href="#" class="btn btn-primary" id="heroConsultationTrigger"
+                >Book a Free Consultation</a
+              >
+              <a href="#" class="btn btn-outline" id="heroQuizTrigger"
+                >Take Quick Career Quiz</a
+              >
+            </div>
+            <div class="trust-badges">
+              <span>Trusted by 10,000+ professionals</span>
+            </div>
+          </div>
+          <div class="hero-form">
+            <h3>Get Your Career Assessment</h3>
+            <p>Fill out the form to receive a personalized career report</p>
+            <form id="leadForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    class="form-control"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone (Optional)</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  class="form-control"
+                  placeholder="Your Phone Number"
+                />
+              </div>
+              <div class="form-group">
+                <label for="education">Current Education/Employment</label>
+                <select id="education" class="form-control" required>
+                  <option value="" disabled selected>Select your status</option>
+                  <option value="student">Student</option>
+                  <option value="employed">Employed</option>
+                  <option value="unemployed">Unemployed</option>
+                  <option value="career-change">Seeking Career Change</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="interest">Area of Interest</label>
+                <select id="interest" class="form-control" required>
+                  <option value="" disabled selected>
+                    Select your interest
+                  </option>
+                  <option value="tech">Technology</option>
+                  <option value="business">Business</option>
+                  <option value="healthcare">Healthcare</option>
+                  <option value="creative">Creative Arts</option>
+                  <option value="education">Education</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>
+                  <input type="checkbox" required />
+                  I agree to receive career guidance and updates
+                </label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                Get My Career Report
+              </button>
+              <p class="consent-text">
+                We respect your privacy — no spam, ever.
+              </p>
+              <div class="urgency-text">
+                <i class="fas fa-clock"></i> Limited free consultation slots
+                this month
+              </div>
+            </form>
+            <div id="formSuccess" class="success-message">
+              <div class="success-icon">
+                <i class="fas fa-check"></i>
+              </div>
+              <h3>Thank You!</h3>
+              <p>
+                We've received your information and will contact you within 24
+                hours.
+              </p>
+              <p>Check your email for your personalized career assessment.</p>
+              <div class="hero-btns">
+                <a href="#" class="btn btn-primary">Schedule Consultation</a>
+                <a href="#" class="btn btn-outline">Join WhatsApp Community</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us">
+      <div class="container">
+        <h2>Why Choose CareerPath Pro?</h2>
+        <p class="section-subtitle">
+          We combine expert guidance with data-driven assessments to help you
+          find and pursue the right career path.
+        </p>
+        <div class="value-cards">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h3>Expert Counselors</h3>
+            <p>
+              Our certified career counselors have helped thousands find their
+              ideal career paths.
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <h3>Data-driven Assessments</h3>
+            <p>
+              Proven assessment tools that analyze your strengths, interests,
+              and personality.
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-road"></i>
+            </div>
+            <h3>Personalized Roadmaps</h3>
+            <p>
+              Custom action plans with clear milestones to guide your career
+              journey.
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <h3>Interview & Resume Help</h3>
+            <p>
+              Comprehensive support for job applications, interviews, and resume
+              building.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="light-bg">
+      <div class="container">
+        <h2>How It Works</h2>
+        <p class="section-subtitle">
+          Our simple 3-step process to help you find and pursue your ideal
+          career
+        </p>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-number">1</div>
+            <h3>Assess</h3>
+            <p>
+              Complete our comprehensive career assessment to identify your
+              strengths, interests, and values.
+            </p>
+          </div>
+          <div class="process-step">
+            <div class="step-number">2</div>
+            <h3>Counsel</h3>
+            <p>
+              Work one-on-one with our expert counselors to interpret results
+              and explore career options.
+            </p>
+          </div>
+          <div class="process-step">
+            <div class="step-number">3</div>
+            <h3>Act</h3>
+            <p>
+              Implement your personalized career roadmap with ongoing support
+              and guidance.
+            </p>
+          </div>
+        </div>
+        <div class="text-center">
+          <a href="#" class="btn btn-primary" id="processCta"
+            >Start Your Assessment Today</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="section-subtitle">
+          Choose the service that fits your career guidance needs
+        </p>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <h3>Career Assessment + Report</h3>
+            </div>
+            <div class="service-body">
+              <p>
+                Comprehensive assessment with detailed career report and
+                recommendations.
+              </p>
+              <ul class="service-features">
+                <li>
+                  <i class="fas fa-check"></i> Personality & aptitude tests
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Detailed career matching report
+                </li>
+                <li><i class="fas fa-check"></i> 5 potential career paths</li>
+                <li><i class="fas fa-check"></i> Skills gap analysis</li>
+              </ul>
+              <div class="service-price">From ₹2,999</div>
+              <a href="#" class="btn btn-outline btn-block">Learn More</a>
+            </div>
+          </div>
+          <div class="service-card popular">
+            <div class="service-header">
+              <h3>One-on-one Counseling</h3>
+            </div>
+            <div class="service-body">
+              <p>
+                Personalized career guidance sessions with expert counselors.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> 4 counseling sessions</li>
+                <li><i class="fas fa-check"></i> Career assessment included</li>
+                <li><i class="fas fa-check"></i> Personalized action plan</li>
+                <li>
+                  <i class="fas fa-check"></i> Resume & interview preparation
+                </li>
+                <li><i class="fas fa-check"></i> 30-day follow-up support</li>
+              </ul>
+              <div class="service-price">From ₹9,999</div>
+              <a href="#" class="btn btn-primary btn-block">Book Now</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <h3>Workshop & Bootcamp</h3>
+            </div>
+            <div class="service-body">
+              <p>
+                Group workshops and intensive bootcamps for career development.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> 2-day career workshop</li>
+                <li>
+                  <i class="fas fa-check"></i> Group activities & networking
+                </li>
+                <li><i class="fas fa-check"></i> Industry expert sessions</li>
+                <li>
+                  <i class="fas fa-check"></i> Career portfolio development
+                </li>
+              </ul>
+              <div class="service-price">From ₹4,999</div>
+              <a href="#" class="btn btn-outline btn-block">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2>Success Stories</h2>
+        <p class="section-subtitle">
+          Hear from professionals who transformed their careers with our
+          guidance
+        </p>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-text">
+              CareerPath Pro helped me transition from marketing to product
+              management. The personalized roadmap and interview preparation
+              were invaluable.
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user"></i>
+              </div>
+              <div class="author-info">
+                <h4>Priya Sharma</h4>
+                <p>Product Manager at TechSolutions</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-text">
+              After my engineering degree, I was confused about my career path.
+              The assessment revealed my aptitude for data science, and now I
+              love my job!
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user"></i>
+              </div>
+              <div class="author-info">
+                <h4>Rahul Verma</h4>
+                <p>Data Scientist at AnalyticsPro</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-text">
+              The career counselors helped me negotiate a 40% salary increase
+              and find a role that aligns with my values and strengths.
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <i class="fas fa-user"></i>
+              </div>
+              <div class="author-info">
+                <h4>Anjali Patel</h4>
+                <p>Senior Marketing Manager</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section id="case-study">
+      <div class="container">
+        <div class="case-study">
+          <div>
+            <h2>From Confusion to Clarity: A Case Study</h2>
+            <p>
+              Meera, a recent graduate with a degree in commerce, was unsure
+              about her career path. She felt disconnected from traditional
+              accounting roles but didn't know what alternatives existed.
+            </p>
+            <p>
+              Through our assessment, we discovered her strong analytical skills
+              and interest in technology. We guided her toward business analysis
+              roles in the IT sector.
+            </p>
+            <div class="case-study-stats">
+              <div class="stat">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Months to transition</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">65%</span>
+                <span class="stat-label">Salary increase</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">12</span>
+                <span class="stat-label">Job interviews</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Job offers</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary">Read Full Case Study</a>
+          </div>
+          <div>
+            <div class="testimonial-card">
+              <div class="testimonial-text">
+                I went from feeling completely lost to having multiple job
+                offers in a field I'm passionate about. The career assessment
+                was incredibly accurate, and my counselor's guidance was
+                instrumental in my success.
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <i class="fas fa-user"></i>
+                </div>
+                <div class="author-info">
+                  <h4>Meera Krishnan</h4>
+                  <p>Business Analyst at FinTech Solutions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <p class="section-subtitle">
+          Get answers to common questions about our career guidance services
+        </p>
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">
+              How much does career counseling cost?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                We offer services at different price points to fit various
+                needs. Our career assessment starts at ₹2,999, while our
+                comprehensive counseling packages begin at ₹9,999. We also offer
+                payment plans to make our services more accessible.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              How long does the career guidance process take?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The assessment typically takes 60-90 minutes to complete.
+                Counseling packages usually span 4-6 weeks with weekly sessions.
+                The entire process from assessment to implementation of your
+                career plan can be completed in 1-3 months, depending on your
+                goals.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Are my assessment results and personal information kept
+              confidential?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Absolutely. We take your privacy seriously. All assessment
+                results and personal information are strictly confidential and
+                stored securely. We never share your data with third parties
+                without your explicit consent.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              What qualifications do your career counselors have?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Our counselors are certified professionals with advanced degrees
+                in psychology, career counseling, or human resources. They have
+                an average of 8+ years of experience in career guidance and
+                regularly participate in ongoing training.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              What if I'm not satisfied with the career options suggested?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Our process is collaborative. If the initial suggestions don't
+                resonate with you, we'll work together to explore alternatives.
+                We offer a satisfaction guarantee - if you're not happy with
+                your assessment results, we provide a free follow-up session to
+                readjust your career plan.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Do you help with job search and interview preparation?
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, our comprehensive counseling packages include resume
+                optimization, LinkedIn profile enhancement, interview
+                preparation, and negotiation strategies. We provide practical
+                tools and mock interviews to build your confidence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>CareerPath Pro</h3>
+            <p>
+              Helping professionals find fulfilling careers through expert
+              guidance and proven assessments.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#why-us">Why Choose Us</a></li>
+              <li><a href="#how-it-works">How It Works</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#testimonials">Success Stories</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul class="footer-links">
+              <li><i class="fas fa-envelope"></i> hello@careerpathpro.com</li>
+              <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+              <li><i class="fas fa-map-marker-alt"></i> Delhi, India</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Trust & Certification</h3>
+            <div class="trust-logos">
+              <div class="trust-logo">ISO Certified</div>
+              <div class="trust-logo">GDPR Compliant</div>
+              <div class="trust-logo">1000+ Clients</div>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy; 2023 CareerPath Pro. All rights reserved. | Built with ❤️ for
+            career success
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Consultation Modal -->
+    <div class="modal" id="consultationModal">
+      <div class="modal-content">
+        <span class="modal-close" id="consultationClose">&times;</span>
+        <div class="modal-header">
+          <h2>Book Your Free Consultation</h2>
+          <p>Schedule a 30-minute session with our career expert</p>
+        </div>
+        <form id="consultationForm">
+          <div class="form-group">
+            <label for="modal-name">Full Name</label>
+            <input
+              type="text"
+              id="modal-name"
+              class="form-control"
+              placeholder="Your Name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="modal-email">Email</label>
+            <input
+              type="email"
+              id="modal-email"
+              class="form-control"
+              placeholder="Your Email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="modal-phone">Phone</label>
+            <input
+              type="tel"
+              id="modal-phone"
+              class="form-control"
+              placeholder="Your Phone Number"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="modal-date">Preferred Date</label>
+            <input type="date" id="modal-date" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="modal-time">Preferred Time</label>
+            <select id="modal-time" class="form-control" required>
+              <option value="" disabled selected>Select time slot</option>
+              <option value="9-11">9:00 AM - 11:00 AM</option>
+              <option value="11-1">11:00 AM - 1:00 PM</option>
+              <option value="1-3">1:00 PM - 3:00 PM</option>
+              <option value="3-5">3:00 PM - 5:00 PM</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            Schedule Consultation
+          </button>
+        </form>
+        <div id="consultationSuccess" class="success-message">
+          <div class="success-icon">
+            <i class="fas fa-check"></i>
+          </div>
+          <h3>Consultation Scheduled!</h3>
+          <p>
+            We've sent a confirmation to your email with calendar invites and
+            next steps.
+          </p>
+          <p>Our career expert will contact you at your scheduled time.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div class="modal" id="quizModal">
+      <div class="modal-content">
+        <span class="modal-close" id="quizClose">&times;</span>
+        <div class="quiz-container">
+          <div class="modal-header">
+            <h2>Quick Career Quiz</h2>
+            <p>Answer 5 questions to discover potential career paths</p>
+          </div>
+          <div id="quizStep1" class="quiz-step">
+            <div class="quiz-question">
+              <h3>What type of activities do you enjoy most?</h3>
+            </div>
+            <div class="quiz-options">
+              <div class="quiz-option" data-value="analytical">
+                Solving complex problems
+              </div>
+              <div class="quiz-option" data-value="creative">
+                Creating something new
+              </div>
+              <div class="quiz-option" data-value="helping">
+                Helping and guiding others
+              </div>
+              <div class="quiz-option" data-value="organizing">
+                Organizing and planning
+              </div>
+            </div>
+            <div class="quiz-nav">
+              <button class="btn btn-outline" id="nextQuestion1">Next</button>
+            </div>
+          </div>
+          <div id="quizResults" class="success-message" style="display: none">
+            <div class="success-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Your Career Matches</h3>
+            <p>Based on your answers, we recommend exploring careers in:</p>
+            <ul style="text-align: left; margin: 1rem 0">
+              <li>Data Analysis</li>
+              <li>Business Strategy</li>
+              <li>Project Management</li>
+            </ul>
+            <p>
+              For a complete assessment and personalized roadmap, book a
+              consultation with our experts.
+            </p>
+            <div class="hero-btns">
+              <a href="#" class="btn btn-primary" id="quizToConsultation"
+                >Book Consultation</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      // Mobile Navigation Toggle
+      const hamburger = document.querySelector(".hamburger");
+      const navLinks = document.querySelector(".nav-links");
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Modal functionality
+      const consultationModal = document.getElementById("consultationModal");
+      const consultationTrigger = document.getElementById(
+        "consultationTrigger"
+      );
+      const heroConsultationTrigger = document.getElementById(
+        "heroConsultationTrigger"
+      );
+      const processCta = document.getElementById("processCta");
+      const consultationClose = document.getElementById("consultationClose");
+      const quizToConsultation = document.getElementById("quizToConsultation");
+
+      const quizModal = document.getElementById("quizModal");
+      const quizTrigger = document.getElementById("quizTrigger");
+      const heroQuizTrigger = document.getElementById("heroQuizTrigger");
+      const quizClose = document.getElementById("quizClose");
+
+      // Open consultation modal
+      [
+        consultationTrigger,
+        heroConsultationTrigger,
+        processCta,
+        quizToConsultation,
+      ].forEach((trigger) => {
+        if (trigger) {
+          trigger.addEventListener("click", (e) => {
+            e.preventDefault();
+            consultationModal.style.display = "flex";
+          });
+        }
+      });
+
+      // Open quiz modal
+      [quizTrigger, heroQuizTrigger].forEach((trigger) => {
+        if (trigger) {
+          trigger.addEventListener("click", (e) => {
+            e.preventDefault();
+            quizModal.style.display = "flex";
+          });
+        }
+      });
+
+      // Close modals
+      consultationClose.addEventListener("click", () => {
+        consultationModal.style.display = "none";
+      });
+
+      quizClose.addEventListener("click", () => {
+        quizModal.style.display = "none";
+      });
+
+      // Close modal when clicking outside
+      window.addEventListener("click", (e) => {
+        if (e.target === consultationModal) {
+          consultationModal.style.display = "none";
+        }
+        if (e.target === quizModal) {
+          quizModal.style.display = "none";
+        }
+      });
+
+      // Form submissions
+      const leadForm = document.getElementById("leadForm");
+      const formSuccess = document.getElementById("formSuccess");
+
+      const consultationForm = document.getElementById("consultationForm");
+      const consultationSuccess = document.getElementById(
+        "consultationSuccess"
+      );
+
+      leadForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        // Simple validation
+        const name = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+
+        if (name && email) {
+          // In a real application, you would send the form data to a server here
+          leadForm.style.display = "none";
+          formSuccess.style.display = "block";
+        }
+      });
+
+      consultationForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        // Simple validation
+        const name = document.getElementById("modal-name").value;
+        const email = document.getElementById("modal-email").value;
+
+        if (name && email) {
+          // In a real application, you would send the form data to a server here
+          consultationForm.style.display = "none";
+          consultationSuccess.style.display = "block";
+        }
+      });
+
+      // Quiz functionality
+      const nextQuestion1 = document.getElementById("nextQuestion1");
+      const quizStep1 = document.getElementById("quizStep1");
+      const quizResults = document.getElementById("quizResults");
+      const quizOptions = document.querySelectorAll(".quiz-option");
+
+      let selectedOption = null;
+
+      quizOptions.forEach((option) => {
+        option.addEventListener("click", () => {
+          // Remove selected class from all options
+          quizOptions.forEach((opt) => opt.classList.remove("selected"));
+          // Add selected class to clicked option
+          option.classList.add("selected");
+          selectedOption = option.getAttribute("data-value");
+        });
+      });
+
+      nextQuestion1.addEventListener("click", () => {
+        if (selectedOption) {
+          quizStep1.style.display = "none";
+          quizResults.style.display = "block";
+        } else {
+          alert("Please select an option before proceeding.");
+        }
+      });
+
+      // FAQ Accordion
+      const faqQuestions = document.querySelectorAll(".faq-question");
+
+      faqQuestions.forEach((question) => {
+        question.addEventListener("click", () => {
+          const answer = question.nextElementSibling;
+          const isActive = answer.classList.contains("active");
+
+          // Close all answers
+          document.querySelectorAll(".faq-answer").forEach((ans) => {
+            ans.classList.remove("active");
+          });
+
+          // Toggle current answer if it wasn't active
+          if (!isActive) {
+            answer.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
